@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:platform.stepfun.com)",
+      "Bash(mkdir -p /Users/liang/work/Step-Realtime-Console-main/src/routes/api/knowledge/upload /Users/liang/work/Step-Realtime-Console-main/src/routes/api/knowledge/stores \"/Users/liang/work/Step-Realtime-Console-main/src/routes/api/knowledge/stores/[id]/files\")",
+      "Bash(bun run *)",
+      "Read(//tmp/**)",
+      "Bash(grep -n \"knowledge\\\\|+page\\\\|KnowledgeSidebar\" /tmp/check_output.txt | head -40)",
+      "Bash(awk -F: '{print $1}')",
+      "Bash(mkdir -p \"/Users/liang/work/Step-Realtime-Console-main/src/routes/api/knowledge/upload/[id]/content\" \"/Users/liang/work/Step-Realtime-Console-main/src/routes/api/knowledge/stores/[id]/files/[file_id]\")",
+      "WebSearch"
+    ]
+  }
+}
